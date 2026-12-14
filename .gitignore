@@ -1,0 +1,13 @@
+node_modules/
+.env
+.env.local
+.DS_Store
+dist/
+build/
+.venv/
+__pycache__/
+*.pyc
+.idea/
+.claude/settings.local.json
+*.pdf
+sessions/
